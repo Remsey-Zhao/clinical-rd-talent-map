@@ -41,10 +41,12 @@
 
 数据由构建脚本生成（项目 `.build/build_clinical_talent.py`）。更新时修改候选人数据后重新运行脚本，即可同步刷新所有 HTML、JSON 与 CSV。
 
-## 手机访问（iPhone）
+## 公网访问
 
-- **公网访问（任一网络可用）**：`https://284fd83677a2f482-183-193-141-76.serveousercontent.com/mobile.html`（临时隧道，依赖 Mac 开机联网；二维码见 `phone_qr.png`）。
-- **局域网访问（同一 Wi-Fi）**：`http://192.168.1.8:8765/mobile.html`（Mac 上需保持 `open_on_phone.command` 或本地 HTTP 服务运行）。
-- **单文件离线版**：`clinical_rd_talent_mobile.html`（与本目录 `mobile.html` 内容相同，约 350 KB）。首页与 28 份个人档案全部静态内嵌，CSS/JS 无外部依赖；可通过隔空投送、微信文件或 iMessage 发送到 iPhone，用 Safari 打开。页面支持无 JavaScript 环境下的基础浏览（点击卡片进入个人档案、返回）。
-- 手机版交互：搜索、按职能/层级/城市筛选、个人档案页、复制摘要、打印/存 PDF；从个人档案返回首页时会保留筛选条件与浏览位置。
-- 如 Mac 的局域网 IP 变化，双击项目根目录 `open_on_phone.command` 可重新启动服务并打印新地址。
+- 电脑版首页：https://remsey-zhao.github.io/clinical-rd-talent-map/
+- 手机版：https://remsey-zhao.github.io/clinical-rd-talent-map/mobile.html
+- GitHub 仓库：https://github.com/Remsey-Zhao/clinical-rd-talent-map
+
+页面已发布到 GitHub Pages，任何人的电脑或手机都可以直接打开，不依赖本地 Mac。手机版为单文件页面：首页与 28 份个人档案全部静态内嵌，CSS/JS 无外部依赖，支持搜索、筛选、个人档案页、复制摘要、打印/存 PDF；外部链接可直接点击，并在页面中显示完整网址与“复制链接”按钮作为兜底。
+
+本地备份：`clinical_rd_talent_mobile.html` 为同一份手机单文件，可离线打开或通过隔空投送发送到 iPhone。
